@@ -1,0 +1,17 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: nginx-service
+  labels:
+    app: nginx
+    envirionment: alpha
+spec:
+  type: ClusterIP
+  selector:
+    app: nginx
+    environment: alpha
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 80
+

@@ -1,0 +1,25 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: nginx-deployment
+  labels:
+    app: nginx
+    environment: alpha
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: nginx
+      environment: alpha
+  template:
+    metadata:
+      labels:
+        app: nginx
+	environment: alpha
+    spec:
+      containers:
+        - name: nginx
+          image: nginx:1.29.6
+          ports:
+            - containerPort: 80
+          imagePullPolicy: IfNotPresent

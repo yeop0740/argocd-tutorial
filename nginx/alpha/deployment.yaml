@@ -15,7 +15,7 @@ spec:
     metadata:
       labels:
         app: nginx
-	environment: alpha
+        environment: alpha
     spec:
       containers:
         - name: nginx

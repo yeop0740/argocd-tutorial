@@ -4,7 +4,7 @@ metadata:
   name: nginx-service
   labels:
     app: nginx
-    envirionment: alpha
+    environment: alpha
 spec:
   type: ClusterIP
   selector:
@@ -14,4 +14,3 @@ spec:
     - protocol: TCP
       port: 80
       targetPort: 80
-
